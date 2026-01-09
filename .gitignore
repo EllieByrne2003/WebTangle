@@ -52,3 +52,5 @@ Mkfile.old
 dkms.conf
 examples/test1/test
 out/test
+compile_commands.json
+examples/simpleTest/test
